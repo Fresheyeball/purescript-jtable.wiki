@@ -58,16 +58,13 @@ What if the containing lists are very long?
 ```json
 {
     "foo": "foozle",
-    "bars": [
-        {
-            "zip": 0,
-            "zop": 5
-        },
-        {
-            "zip": 3,
-            "zop": 7
-        }
-    ]
+    "bars": [{
+        "zip": 0,
+        "zop": 5
+      },{
+        "zip": 3,
+        "zop": 7
+    }]
 }
 ```
 
