@@ -82,7 +82,7 @@ would render as:
 |----------|-----|-----|
 ```
 
-if there are 2 of these in a collection of homogeneous json
+if there are 3 of these in a collection of homogeneous json
 
 ```
 |----------|-----------|
